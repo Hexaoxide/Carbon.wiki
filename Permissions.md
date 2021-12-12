@@ -4,31 +4,29 @@ The following is a list of permission nodes that are checked in the plugin, and 
 
 Node | Function
 | --- | --- |
-[switch]: `carbonchat.switch` | Switching to channels
-`carbonchat.switch.others` | Sets other player's selected channel
-`carbonchat.setcolor.channelname` | Sets the user's color for the given channel
-`carbonchat.reload` | Reloads config
-`carbonchat.clearchat.clear` | Clears the chat
-`carbonchat.clearchat.exempt` | Prevents your chat from being cleared
-`carbonchat.clearchat.notify` | Notifies you that chat has been cleared
-`carbonchat.ignore` | Ignores specified player (hides their messages)
-`carbonchat.ignore.exempt` | Prevents players from /ignore'ing you
-`carbonchat.me` | Says action in chat (/rp)
-`carbonchat.nickname` | Allows nicknaming oneself
-`carbonchat.nickname.others` | Allows nicknaming others
-`carbonchat.message` | Messages specific player
-`carbonchat.mute` | Mutes specified player
-`carbonchat.mute.exempt` | Prevents you from being 
-`carbonchat.shadowmute` | ShadowMutes specified player
-`carbonchat.shadowmute.exempt` | Prevents you from being ShadowMuted
-`carbonchat.reply` | Replies to person who last messaged you
-`carbonchat.spy.channelname` | Shows all messages from specified channel
-`carbonchat.toggle` | Shows/Hides specified channel's messages
-`carbonchat.channels.channelname.see` | If you can see messages in specified channel
-`carbonchat.channels.channelname.use` | If you can send messages in specified channel
-`carbonchat.group.groupname` | Gives user the group `groupname`, must be [enabled](Basic-Configuration#primary-group-only)
-`carbonchat.channellist` | Allows user to list which channels they can see
-`carbonchat.channellist.others` | Allows user to list which channels another user can see
-`carbonchat.channellist.bypass` | Allows user to list channels that they or another user cannot see
-`carbonchat.formatting` | Allows user to use formatting codes anywhere
-`carbonchat.channels.channelname.formatting` | Allows user to use formatting codes in specified channel.
+carbon.channelname | Allows access to the /channel and /<channelname> commands, as well as the ability to see messages in the channel.
+carbon.channelname.speak | Required to allow the player to speak in the channel.
+carbon.clearchat.clear | Clears the chat for all players except those with `carbon.chearchat.exempt`.
+carbon.clearchat.exempt | Exempts the player from having their chat cleared when /clearchat is executed.
+carbon.debug |
+carbon.help |
+carbon.hideidentity |
+carbon.ignore.exempt |
+carbon.ignore.ignore |
+carbon.ignore.unignore |
+carbon.itemlink |
+carbon.mute.exempt |
+carbon.mute.info |
+carbon.mute.mute |
+carbon.mute.notify |
+carbon.mute.unmute |
+carbon.nickname |
+carbon.nickname.others |
+carbon.nickname.see |
+carbon.nickname.self |
+carbon.nickname.set |
+carbon.reload |
+carbon.whisper |
+carbon.whisper.continue |
+carbon.whisper.reply |
+carbon.whisper.vanished |
