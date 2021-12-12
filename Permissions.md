@@ -27,6 +27,6 @@ carbon.nickname.self | Checks/sets your nickname.
 carbon.nickname.set | Sets your/other player's nicknames.
 carbon.reload | Reloads Carbon's config, channel settings, and translations.
 carbon.whisper | Sends private messages to other players.
-carbon.whisper.continue | 
-carbon.whisper.reply |
-carbon.whisper.vanished |
+carbon.whisper.continue | Sends a message to the last player you whispered.
+carbon.whisper.reply | Sends a message to the last player who messaged you.
+carbon.whisper.vanished | Allows the player to send messages to vanished players.
