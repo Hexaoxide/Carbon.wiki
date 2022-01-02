@@ -16,5 +16,5 @@ ___
 
 `Issue Tracker`
 
-- If you believe you have found a bug with the plugin, feel free to [make an issue](https://github.com/Draycia/Chat/issues/new) on the the [issue tracker](https://github.com/Draycia/Chat/issues)! Bugs will be looked into and addressed at the earliest opportunity.
+- If you believe you have found a bug with the plugin, feel free to [make an issue](https://github.com/Hexaoxide/Carbon/issues/new) on the the [issue tracker](https://github.com/Hexaoxide/Carbon/issues)! Bugs will be looked into and addressed at the earliest opportunity.
 ____
