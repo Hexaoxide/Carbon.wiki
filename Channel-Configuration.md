@@ -31,7 +31,7 @@ You can add per-language formats using the `locales` section of a channel. To do
 
 ### key
 
-This setting will be used internally and in other configs ([like here](Basic-Configuration/overview/default-channel)) to identify the channel. It is good practice to name them following the default naming scheme, `carbon:<channelname>` as it will ensure seamless functionality.
+This setting will be used internally and in other configs ([like here](Basic-Configuration#default-channel)) to identify the channel. It is good practice to name them following the default naming scheme, `carbon:<channelname>` as it will ensure seamless functionality.
 
 ### permission
 
