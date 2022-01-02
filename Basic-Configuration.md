@@ -42,11 +42,11 @@ custom-placeholders {
 
 ### default-channel
 
-This setting determines the channel that players will be in when they join. By default it is `carbon:global`, which corresponds to the `global.conf` file in the `CarbonChat/channels` folder.
+This setting determines the channel that players will be in when they join. By default it is `carbon:global`, which corresponds to the [`global.conf`](global.conf) file in the `CarbonChat/channels` folder.
 
 ### default-locale
 
-This setting determines the default locale used for plugin messages. By default it is `en_US` which corresponds to the `messages-en_US.properties` file in the `CarbonChat/locale` folder.
+This setting determines the default locale used for plugin messages. By default it is `en_US` which corresponds to the [`messages-en_US.properties`](messages-en_US.properties) file in the `CarbonChat/locale` folder.
 
 ### ping-settings
 
