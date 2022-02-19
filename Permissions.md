@@ -6,7 +6,7 @@ Node | Function
 | --- | --- |
 carbon.channel.channelname | Allows access to the /channel and /\<channelname> commands.
 carbon.channel.channelname.see | Required to allow the player to see messages in the channel.
-carbon.channelname.speak | Required to allow the player to send messages in the channel.
+carbon.channel.channelname.speak | Required to allow the player to send messages in the channel.
 carbon.clearchat.clear | Allows a player to clear the chat for all players except those with `carbon.chearchat.exempt`.
 carbon.clearchat.exempt | Exempts the player from having their chat cleared when /clearchat is executed.
 carbon.debug | Allows a sender to quickly check what carbon thinks the player's primary and non-primary groups are.
