@@ -4,7 +4,8 @@ The following is a list of permission nodes that are checked in the plugin, and 
 
 Node | Function
 | --- | --- |
-carbon.channel.channelname | Allows access to the /channel and /\<channelname> commands.
+carbon.channel | Allows base access to the /channel command.
+carbon.channel.channelname | Allows access to the /channel and /\<channelname> commands for the specified channel.
 carbon.channel.channelname.see | Required to allow the player to see messages in the channel.
 carbon.channel.channelname.speak | Required to allow the player to send messages in the channel.
 carbon.clearchat.clear | Allows a player to clear the chat for all players except those with `carbon.chearchat.exempt`.
