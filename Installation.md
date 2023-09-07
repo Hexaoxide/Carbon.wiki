@@ -8,7 +8,7 @@ Currently, Carbon supports two different setups:
 
 Each setup has its pros and cons, but in general, option 1/installed on all backends is more fully featured and should be preferred when possible.
 
-# Installation
+## Installation
 
 To install Carbon, all you need to do is drop the plugin into your server's `plugins` (or `mods`) folder, and start the server. The rest of the file creation will be handled by the plugin the first time you start it. 
 
