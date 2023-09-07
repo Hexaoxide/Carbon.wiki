@@ -13,6 +13,16 @@ Just about every single setting and format in Carbon is configurable, which allo
 
 With that covered, we will go over in a bit more detail the channel system, the basic options which most people will need to use, and the placeholders which Carbon supports in its formatting.
 
+## Choosing a configuration
+
+Currently, Carbon supports two different setups:
+1) Carbon is installed on one or more backends (but not the proxy)
+   - For 2+ servers a messaging service is used to communicate (i.e. Redis), and external database storage must be used
+2) Carbon is installed on Velocity (but not the backends)
+   - Currently only single-proxy setups are supported (multi-proxy support is planned)
+
+Each setup has its pros and cons, but in general, option 1/insntalled on all backends is more fully featured and should be preferred when possible.
+
 ## Channels System
 
 The channels system, as described above, is a powerful method of customizing chat exactly how you want it. Even if you want just one channel, it's a simple matter to configure it function exactly how you want it to! Here's an overview:
