@@ -1,6 +1,16 @@
+## Choosing a configuration
+
+Currently, Carbon supports two different setups:
+1) Carbon is installed on one or more backends (but not the proxy)
+   - For 2+ servers a messaging service is used to communicate (i.e. Redis), and external database storage must be used
+2) Carbon is installed on Velocity (but not the backends)
+   - Currently, only single-proxy setups are supported (multi-proxy support is planned)
+
+Each setup has its pros and cons, but in general, option 1/installed on all backends is more fully featured and should be preferred when possible.
+
 # Installation
 
-To install Carbon, all you need to do is drop the plugin into your server's `plugins` folder, and start the server. The rest of the file creation will be handled by the plugin the first time you start it. 
+To install Carbon, all you need to do is drop the plugin into your server's `plugins` (or `mods`) folder, and start the server. The rest of the file creation will be handled by the plugin the first time you start it. 
 
 ## Setup
 
@@ -14,4 +24,9 @@ For Carbon to start up, you need LuckPerms. This is in order to retrieve groups,
 
 ## Compatibility
 
-So far, this plugin is only tested on Spigot and Paper 1.18.1. Even so, no versions/server softwares are guaranteed to work, though they may and probably will.
+- Paper 1.19.4+
+- Fabric 1.20.1
+- Velocity 3.2.0+
+- ~~Sponge API 11 (1.20.1)~~
+
+*Sponge module is awaiting updates.*
