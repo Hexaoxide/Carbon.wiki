@@ -17,8 +17,8 @@ carbon.ignore | Allows a user to ignore players, hiding messages they send in ch
 carbon.ignore.exempt | Prevents a player from being ignored.
 carbon.ignore.unignore | Allows a player to remove someone from their ignore list.
 carbon.itemlink | Allows a player to display their held or equipped item in chat.
-carbon.crossserver | Allows cross server messages to be seen by the player.
-carbon.parties | Allows the creation and use of the parties.
+carbon.crossserver | Allows cross server messages to be received by the player.
+carbon.parties | Allows the creation and use of chat parties.
 carbon.mute | Allows a user to mute players, preventing them from sending messages or whispers.
 carbon.mute.exempt | Prevents a player from being muted.
 carbon.mute.info | Allows checking if others are muted or not.
