@@ -1,4 +1,5 @@
 # CarbonChat API
+
 ## Dependency information
 Releases and betas are published to Maven Central
 
@@ -30,3 +31,6 @@ dependencies {
     compileOnly("de.hexaodi:carbonchat-api:2.1.0-beta.24")
 }
 ```
+
+## Javadocs
+https://javadocs.dev/de.hexaoxi/carbonchat-api
