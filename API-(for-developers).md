@@ -16,7 +16,7 @@ Maven
 <dependency>
     <groupId>de.hexaoxi</groupId>
     <artifactId>carbonchat-api</artifactId>
-    <version>2.1.0-beta.24</version>
+    <version>3.0.0-beta.26</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -28,7 +28,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("de.hexaodi:carbonchat-api:2.1.0-beta.24")
+    compileOnly("de.hexaoxi:carbonchat-api:3.0.0-beta.26")
 }
 ```
 
