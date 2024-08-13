@@ -1,5 +1,5 @@
 # Permissions
-Carbon: `v3.0.0-beta.25`  
+Carbon: `v3.0.0-beta.28` (unreleased)  
 The following is a list of permission nodes that are checked in the plugin, and their function:
 
 Node | Function
@@ -30,6 +30,7 @@ carbon.nickname.see | Allows a player to check their or other players' nicknames
 carbon.nickname.self | Allows a player to check or set their own nickname.
 carbon.nickname.set | Allows a player to sets their or other players' nicknames.
 carbon.reload | Permits the reloading of Carbon's config, channel settings, and translations.
+carbon.spy | Allows a player to view all private and channel messages they otherwise wouldn't see.
 carbon.whisper | Allows a player to send private messages to other players.
 carbon.whisper.continue | Allows a player to send a message to the last player they whispered.
 carbon.whisper.reply | Allows a player to send a message to the last player who messaged them.
