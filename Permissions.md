@@ -32,6 +32,9 @@ carbon.nickname.set | Allows a player to sets their or other players' nicknames.
 carbon.reload | Permits the reloading of Carbon's config, channel settings, and translations.
 carbon.spy | Allows a player to view all private and channel messages they otherwise wouldn't see.
 carbon.whisper | Allows a player to send private messages to other players.
+carbon.whisper | Allows base access to the /message command.
+carbon.whisper.send  | Send whisper messages with /msg /reply /continue.
+carbon.whisper.receive | Receive messages sent with /msg /reply /continue.
 carbon.whisper.continue | Allows a player to send a message to the last player they whispered.
 carbon.whisper.reply | Allows a player to send a message to the last player who messaged them.
 carbon.whisper.vanished | Allows a player to send messages to vanished players.
