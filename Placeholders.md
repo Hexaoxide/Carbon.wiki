@@ -21,6 +21,6 @@ Placeholder | Description
 
 Placeholders from PlaceholderAPI can be used in many message formats out of the box, in their usual `%placeholder%` format.
 
-Placeholders that contain legacy color codes (&###### or &4, etc.) that are used for formatting channels should use [Kyorify](https://api.extendedclip.com/expansions/kyorify/) in order to convert them to MiniMessage format. (ex. %kyorify_luckperms_prefix% over %luckperms_prefix%)
+Placeholders that contain legacy color codes (&###### or &4, etc.) that are used for channel formats should use [Kyorify](https://api.extendedclip.com/expansions/kyorify/) in order to convert them to MiniMessage format. (ex. %kyorify_luckperms_prefix% over %luckperms_prefix%)
 
 Use MiniPlaceholders (see above section) and [PlaceholderAPI-Expansion](https://hangar.papermc.io/MiniPlaceholders/PlaceholderAPI-Expansion) to use PlaceholderAPI anywhere MiniPlaceholders works, with more options for how placeholders are interpreted.
