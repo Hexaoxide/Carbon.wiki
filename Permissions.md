@@ -30,7 +30,7 @@ carbon.nickname.see | Allows a player to check their or other players' nicknames
 carbon.nickname.self | Allows a player to check or set their own nickname.
 carbon.nickname.set | Allows a player to sets their or other players' nicknames.
 carbon.reload | Permits the reloading of Carbon's config, channel settings, and translations.
-carbon.spy | Allows a player to view all private and channel messages they otherwise wouldn't see.
+carbon.spy | Allows access to the /spy command, allowing a player to view all private and channel messages they otherwise wouldn't see.
 carbon.whisper | Allows a player to send private messages to other players.
 carbon.whisper.message | Allows base access to the /message command.
 carbon.whisper.send  | Send whisper messages with /msg /reply /continue.
