@@ -38,6 +38,7 @@ carbon.whisper.receive | Receive messages sent with /msg /reply /continue.
 carbon.whisper.continue | Allows a player to send a message to the last player they whispered.
 carbon.whisper.reply | Allows a player to send a message to the last player who messaged them.
 carbon.whisper.vanished | Allows a player to send messages to vanished players.
+carbon.chatlinks | Makes links in chat clickable. 
 
 # Nickname Tag Permissions
 Node | Function
