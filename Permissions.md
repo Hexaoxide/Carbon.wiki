@@ -1,5 +1,5 @@
 # Permissions
-Carbon: `v3.0.0-beta.28`
+Carbon: `v3.0.0-beta.28`  
 The following is a list of permission nodes that are checked in the plugin, and their function:
 
 Node | Function
