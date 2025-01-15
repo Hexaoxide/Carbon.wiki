@@ -24,3 +24,5 @@ Placeholders from PlaceholderAPI can be used in many message formats out of the 
 Placeholders that contain legacy color codes (&###### or &4, etc.) that are used for channel formats should use [Kyorify](https://api.extendedclip.com/expansions/kyorify/) in order to convert them to MiniMessage format. (ex. %kyorify_luckperms_prefix% over %luckperms_prefix%)
 
 Use MiniPlaceholders (see above section) and [PlaceholderAPI-Expansion](https://hangar.papermc.io/MiniPlaceholders/PlaceholderAPI-Expansion) to use PlaceholderAPI anywhere MiniPlaceholders works, with more options for how placeholders are interpreted.
+
+To get backend placeholders on Velocity, use MiniPlaceholders, the PAPI-Expansion, and [PAPIProxyBridge](https://modrinth.com/plugin/papiproxybridge).
