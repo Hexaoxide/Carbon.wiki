@@ -18,6 +18,7 @@ Command | Aliases | Permission | Description
 `/nickname --reset` | `/nick --r` | `carbon.nickname.set` | Resets your/other players' nicknames.
 `/carbon reload` | None | `carbon.reload` | Reloads Carbon's config, channel settings, and translations.
 `/reply` | `/r` | `carbon.whisper.reply` | Sends a message to the last player who messaged you.
+`/togglemsg` | `/togglepm` | `carbon.togglemsg` | Hides/shows incoming private messages.
 `/unignore` | `/unblock` | `carbon.ignore.unignore` | Removes a player from the sender's ignore list.
 `/unmute` | None | `carbon.mute.unmute` | Unmutes a player, allowing them to use chat and send whispers.
 `/whisper` | `/w`, `message`, `msg`, `m`, `tell` | `carbon.whisper` | Sends a private message to another player.
