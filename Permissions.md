@@ -39,6 +39,8 @@ carbon.whisper.continue | Allows a player to send a message to the last player t
 carbon.whisper.reply | Allows a player to send a message to the last player who messaged them.
 carbon.whisper.vanished | Allows a player to send messages to vanished players.
 carbon.chatlinks | Makes links in chat clickable. 
+carbon.togglemsg | Allows access to the /togglemsg command, allowing players to hide/show private messages.
+carbon.togglemsg.exempt | Prevents player's private messages from being hidden by /togglemsg
 
 # Nickname Tag Permissions
 Node | Function
