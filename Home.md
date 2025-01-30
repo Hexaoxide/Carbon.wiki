@@ -9,10 +9,8 @@
 
 - If the wiki does not have your answer, feel free to join the [discord server](https://discord.gg/S8s75Yf) to ask for help.
 
-___
 # Bugs and Suggestions
 
 `Issue Tracker`
 
 - If you believe you have found a bug with the plugin, feel free to [make an issue](https://github.com/Hexaoxide/Carbon/issues/new) on the the [issue tracker](https://github.com/Hexaoxide/Carbon/issues)! Bugs will be looked into and addressed at the earliest opportunity.
-____
