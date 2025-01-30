@@ -42,6 +42,7 @@ carbon.whisper.vanished | Allows a player to send messages to vanished players.
 carbon.chatlinks | Makes links in chat clickable.
 carbon.togglemsg | Allows access to the `/togglemsg` command, allowing players to hide/show private messages.
 carbon.togglemsg.exempt | Prevents player's private messages from being hidden by `/togglemsg`.
+carbon.filter | Allows a player to toggle optional chat filter defined in [config.conf](https://github.com/Hexaoxide/Carbon/wiki/config.conf)
 carbon.itemlink | Allows a player to display their held or equipped item in chat. Available placeholders are listed [here](#itemlinks).
 carbon.nickname.tags.<type> | Handles permissions that are checked when setting a nickname. Available types are listed [here](#format-tag-permissions).
 carbon.parties.name.tags.<type> | Handles permissions that are checked when setting a partyname. Available types are listed [here](#format-tag-permissions).
