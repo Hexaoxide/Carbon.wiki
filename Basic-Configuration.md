@@ -219,4 +219,11 @@ Determines whether Carbon should check for plugin updates via the GitHub API on 
 
 ### `optional-chat-filter`
 
-A toggleable chat filter that players can enable or disable individually with the `/optionalfilter` command. Useful for mild profanity filtering.
+A toggleable chat filter that players can enable or disable individually with the `/filter` command. Useful for mild profanity filtering.
+
+###### Example
+```hocon
+optional-chat-filter = {
+    "\\b(hell)\\b" = "h***"
+    "\\b(damn)\\b" = "d***"
+}
