@@ -1,7 +1,4 @@
-# Basic Configuration
-
-Here you will find basic configuration instructions and guidelines for the Carbon `config.conf`. 
-- The default config itself can be found [here](config.conf)
+Here you will find basic configuration instructions and guidelines for the Carbon `config.conf`. The default config itself can be found [here](config.conf)
 
 ## Getting Started
 
