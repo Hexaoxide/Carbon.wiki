@@ -1,5 +1,3 @@
-# Channel Configuration
-
 Here you will find channel configuration instructions and guidelines for the Carbon `global.conf` and other channel configs. The default global channel config itself can be found [here](global.conf).
 
 ## Formatting
