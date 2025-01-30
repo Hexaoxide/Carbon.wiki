@@ -1,7 +1,5 @@
  Welcome to the Carbon wiki. Here you will find a documentation for the plugin, including installation, configuration, troubleshooting, permissions, and usage.
 
- ___
-
 # Support
 
 `1) The Wiki` 
