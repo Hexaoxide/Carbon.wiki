@@ -1,5 +1,3 @@
-# CarbonChat API
-
 ## Dependency information
 Releases and betas are published to Maven Central
 
