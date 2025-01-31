@@ -1,4 +1,4 @@
-Here you will find basic configuration instructions and guidelines for the Carbon `config.conf`. The default config itself can be found [here](config.conf)
+Here you will find basic configuration instructions and guidelines for the Carbon `config.conf` file. The default config itself can be found [here](config.conf)
 
 ## Getting Started
 
@@ -12,7 +12,7 @@ With that covered, we will go over in a bit more detail the channel system, the 
 
 ## Channels System
 
-The channels system, as described above, is a powerful method of customizing chat exactly how you want it. Even if you want just one channel, it's a simple matter to configure it function exactly how you want it to! Here's an overview:
+The channels system, as described above, is a powerful method of customizing chat exactly how you want it. Even if you want just one channel, it's a simple matter to configure it to function exactly how you want it to! Here's an overview:
 
 ## Overview
 
@@ -36,8 +36,8 @@ If enabled, using a channel’s command while already in that channel will retur
 
 Determines how player data is stored. Options are: 
 
-  - `JSON` - JavaScript Object Notation. Store locally. Best for small servers.
-  - `H2` - H2 Database Engine. Uses an embedded SQL database stored locally. Suitable for small to medium-sized servers that need structured data storage without external servers.
+  - `JSON` - JavaScript Object Notation. Stored locally. Best for small servers.
+  - `H2` - H2 Database. Uses an embedded SQL database stored locally. Suitable for small to medium-sized servers that need structured data storage without external servers.
   - `MYSQL` - MySQL Database. Uses a MySQL server to store data. Recommended for large servers or networks needing fast and scalable data access. Requires a database to be configured in [`database-settings`](#database-settings).
   - `PSQL`- PostgreSQL Database. Uses a PostgreSQL server to store data. Recommended for large servers or networks needing fast and scalable data access. Requires a database to be configured in [`database-settings`](#database-settings).
 
@@ -46,7 +46,7 @@ Determines how player data is stored. Options are:
 Configures database connection settings when using `MYSQL` or `PSQL`. This section is ignored when `JSON` or `H2` is selected as [`storage-type`](#storage-type). Options are:
 
 - `url` – JDBC URL for connecting to the database. Suggested defaults for different databases are:
-	- MySQL: `jdbc:mysql://host:3306/DB`
+    - MySQL: `jdbc:mysql://host:3306/DB`
     - MariaDB: `jdbc:mariadb://host:3306/DB`
     - PostgreSQL: `jdbc:postgresql://host:5432/database`
 - `username` – The database login username.
@@ -76,7 +76,8 @@ Configures cross-server messaging between multiple servers. `carbon.crossserver`
 
 ### `nickname-settings`
 
-- Manages player nickname settings.
+Manages player nickname settings.
+
 - `use-carbon-nicknames` – Determines whether Carbon should handle nickname management. Disable to let other plugins to take over management.
 - `update-tab-list` – If enabled, updates a player’s tab list display name to match their nickname (**Paper only**).
 - `min-length` – The minimum number of characters allowed in a nickname, excluding formatting.
@@ -105,8 +106,8 @@ This section of the config sets custom placeholders that can be used in chat (fo
 ###### Example
 ```hocon
 custom-placeholders = {
-  test="This is an example!"
-  papitest="%server_tps%!"
+  test = "This is an example!"
+  papitest = "%server_tps%!"
 }
 ```
 Based on the example, `<test>` would display as `This is an example!` and `<papitest>`, on a 20TPS server with the PAPI 'Server' expansion installed, would display as `20.0!`.
@@ -156,7 +157,7 @@ Based on the example `hell` (but not hello due to `\\b`) will be replaced with `
 Configures the behavior of player mentions in chat.
 
 - `highlight-text-color` – The color used to highlight a player’s name when mentioned.
-- `prefix` – The character used to trigger a mention (e.g., `@`).
+- `prefix` – The character used to trigger a mention.
 - `play-sound` – If enabled, plays a sound when a player is mentioned.
 - `name` – The name of the sound effect played on mention. Reference for names can be found [here](https://jd.papermc.io/paper/1.21.4/org/bukkit/Sound.html). Sound names need to be prefixed with `minecraft:` and should be separated with dots (.) instead of underscores (_) like in the Paper Javadocs. For example, `AMBIENT_CRIMSON_FOREST_LOOP` would become `minecraft:ambient.crimson.forest.loop` where `source` would be `ambient`.
 - `source` – Specifies the music category and options the sound falls under. Must be one of `master`, `music`, `record`, `weather`, `block`, `hostile`, `neutral`, `player`, `ambient`, or `voice`. If omitted, `master` is used.
@@ -204,7 +205,7 @@ Settings for compatibility with other plugins and mods. Settings only apply when
 	- `truce-channel` – Whether to enable a truce chat channel.
 	- `faction-mod-channel` – Whether to enable a faction moderator-only channel.
 - `mcmmo` – Enables integration with [mcMMO](https://mcmmo.org/).
-	- `party-channel` – Enables mcMMO’s party chat system replacing Carbon's. Make sure to **disable** Carbon's [`party-chat`](#party-chat) feature first! Some of mcMMO's party-chat commands are still accessible which will not utilise Carbon for so they will need to be overriden/disabled within mcMMO.
+	- `party-channel` – Enables mcMMO’s party chat system replacing Carbon's. Make sure to **disable** Carbon's [`party-chat`](#party-chat) feature first! Some of mcMMO's party-chat commands are still accessible, which do not utilise Carbon for it's formatting so they will need to be overriden/disabled within mcMMO.
 - `towny` – Enables integration with [Towny](https://github.com/TownyAdvanced/Towny).
 	- `town-channel` – Whether to enable a town chat channel.
 	- `nation-channel` – Whether to enable a nation chat channel.
