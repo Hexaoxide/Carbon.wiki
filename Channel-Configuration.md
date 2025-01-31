@@ -76,7 +76,7 @@ If true, players will be able to see if they're not sending messages to anyone b
 
 ### `cooldowns`
 
-Dynamically created hashmap of players and their current cooldown. Need not be edited!
+Dynamically created hashmap of players and their current cooldown. Do not edit manually.
 
 ### `cooldown`
 
