@@ -25,3 +25,5 @@ Command | Aliases | Permission | Description
 `/togglemsg` | `/togglepm` | `carbon.togglemsg` | Hides/shows incoming private messages.
 `/carbondebug` | `/cdebug` | `carbon.debug` | Allows the sender to quickly check what carbon thinks the player's primary and non-primary groups are.
 `/carbon help` | None | `carbon.help` | Command description.
+
+`<player>` in `/ignore`, `/unignore`, `/mute`, `/unmute`, `/muteinfo` and `/updateusername` can be replaced with UUID if the `-u` or `--uuid` flag is used. Example: `/mute --uuid f84c6a79-44e4-4d98-8ca7-7d6dd8bb3c64`.
