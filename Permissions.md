@@ -44,9 +44,9 @@ carbon.togglemsg | Allows access to the `/togglemsg` command, allowing players t
 carbon.togglemsg.exempt | Prevents player's private messages from being hidden by `/togglemsg`.
 carbon.filter | Allows a player to toggle optional chat filter defined in [config.conf](https://github.com/Hexaoxide/Carbon/wiki/config.conf)
 carbon.itemlink | Allows a player to display their held or equipped item in chat. Available placeholders are listed [here](#itemlinks).
-carbon.nickname.tags.<type> | Handles permissions that are checked when setting a nickname. Available types are listed [here](#format-tag-permissions).
-carbon.parties.name.tags.<type> | Handles permissions that are checked when setting a partyname. Available types are listed [here](#format-tag-permissions).
-carbon.messagetags.<type> | Handles permissions that are checked when sending a message in chat. Available types are listed [here](#format-tag-permissions).
+carbon.nickname.tags.`<type>` | Handles permissions that are checked when setting a nickname. Available types are listed [here](#format-tag-permissions).
+carbon.parties.name.tags.`<type>` | Handles permissions that are checked when setting a partyname. Available types are listed [here](#format-tag-permissions).
+carbon.messagetags.`<type>` | Handles permissions that are checked when sending a message in chat. Available types are listed [here](#format-tag-permissions).
 
 # Itemlinks
 
