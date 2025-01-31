@@ -1,5 +1,3 @@
-# Placeholders
-
 ## [MiniPlaceholders](https://hangar.papermc.io/MiniPlaceholders/MiniPlaceholders) (All platforms)
 
 MiniPlaceholders is a modern placeholder API for MiniMessage.
