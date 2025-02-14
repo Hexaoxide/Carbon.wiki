@@ -31,4 +31,4 @@ dependencies {
 ```
 
 ## Javadocs
-https://javadocs.dev/de.hexaoxi/carbonchat-api
+https://javadoc.io/doc/de.hexaoxi/carbonchat-api/latest/index.html
