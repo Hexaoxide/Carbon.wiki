@@ -18,7 +18,7 @@ Command | Aliases | Permission | Description
 `/nickname --reset` | `/nick` | `carbon.nickname.set` | Resets your/other players' nicknames.
 `/updateusername <player>` | `/updatename` | `carbon.updateusername` | Updates your/other players' username by fetching profile data again.
 `/carbon reload` | None | `carbon.reload` | Reloads Carbon's config, channel settings, and translations.
-`/filter` | None | `carbon.filter` | Toggles optional chat filter defined in [config.conf](config.conf)
+`/filter` | None | `carbon.filter` | Toggles defined optional chat filter. See here(Basic-Configuration#optional-chat-filter) for info.
 `/reply` | `/r` | `carbon.whisper.reply` | Sends a message to the last player who messaged you.
 `/continue` | `/c` | `carbon.whisper.continue` | Sends a message to the last player whispered.
 `/whisper <player>` | `/w`, `message`, `msg`, `m`, `tell` | `carbon.whisper` | Sends a private message to another player.
