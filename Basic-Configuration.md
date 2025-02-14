@@ -12,7 +12,7 @@ The style for message formatting is [MiniMessage](https://docs.adventure.kyori.n
 
 ## Configuration
 
-Carbon has various global settings that can be configured as follows in the `config.conf` file. Note that individual channels can be configured too as seen [here](../Channel-Configuration).
+Carbon has various global settings that can be configured as follows in the `config.conf` file. Note that individual channels can be configured too as seen [here](Channel-Configuration).
 
 ### `config-version`
 
