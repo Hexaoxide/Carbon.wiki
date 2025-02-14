@@ -2,7 +2,7 @@ Here you will find channel configuration instructions and guidelines for the Car
 
 ## Formatting
 
-The style for channel formatting is [MiniMessage](https://docs.adventure.kyori.net/minimessage#format), and PlaceholderAPI placeholders (surrounded by `%`) are permitted if you have PlaceholderAPI installed.
+The style for channel formatting is MiniMessage, see [formatting](Basic-configuration#Formatting) section for more info. PlaceholderAPI placeholders (surrounded by `%`) are permitted if you have PlaceholderAPI installed.
 
 ## Overview
 
