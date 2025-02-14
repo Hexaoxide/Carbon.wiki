@@ -22,7 +22,23 @@ Used internally to track changes to the config. Do not edit manually.
 
 ### `default-locale`
 
-This setting determines the default locale used for plugin messages. By default it is `en_US` which corresponds to the [`messages-en_US.properties`](messages-en_US.properties) file in the `CarbonChat/locale` folder.
+This setting determines the default locale used for plugin messages. By default it is `en_US` which corresponds to the [`messages-en_US.properties`](messages-en_US.properties) file in the `CarbonChat/locale` folder. For translations, there are various tags/placeholders used throughout the files such as <display_name> and <input>, note that these may or may not parse if used in other translation keys! For example <input> may not work in `whisper.from` translation key. Following are some tags you can use that are not used in the default translation file:
+
+#### `<render_for>`
+
+<render_for> dynamically renders placeholders for a specific player, useful in places such as `whisper.to` format and other keys. It can be used to render placeholders with respect to the recipient for example instead of the sender's.
+
+Basic syntax: `<render_for:'<target_uuid>':'<placeholders>'>`
+
+- `<target_uuid>`: The literal UUID of the player. Alternatively it can be replaced with `<recipient_uuid>` for dynamic formatting.
+
+- `<placeholders>`: Any combination of PAPI placeholders like `<luckperms_prefix>` etc or in-built placeholders.
+
+###### Example
+```INI
+whisper.to: "<gold>[<green>You</green>] -> [<render_for:\'<recipient_uuid>':\'<luckperms_prefix><recipient_display_name>'></green>] <message>"
+```
+Above example ensures the whisper message sender sees the prefix of the recipient in the formatted message.
 
 ### `default-channel`
 
