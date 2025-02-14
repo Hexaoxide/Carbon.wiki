@@ -1,4 +1,3 @@
-Carbon: `v3.0.0-beta.28`  
 The following is a list of permission nodes that are checked in the plugin, and their function:
 
 Node | Function
@@ -49,6 +48,7 @@ carbon.parties.name.tags.`<type>` | Handles permissions that are checked when se
 carbon.messagetags.`<type>` | Handles permissions that are checked when sending a message in chat. Available types are listed [here](#format-tag-permissions).
 
 # Itemlinks
+Itemlinks will not work if Carbon is installed on Velocity.
 
 - Helmet slot: `<helm>`, `<helmet>`, `<hat>`, `<head>`
 - Chestplate slot: `<chest>`, `<chestplate>`
@@ -63,7 +63,8 @@ Tags follow [Minimessage formatting](https://docs.advntr.dev/minimessage/format.
 
 Type | Function
 | --- | --- |
-`color` | Allows the use of colors.
+`hex` | Allows the use of hex codes for colors. Negative `named.<colorname>` permission also negates the respective hex code.
+`named.<colorname>` | Allows the use of the 16 named Minecraft color constants. Use `*` for all colors.
 `gradient` | Allows the use of gradients.
 `rainbow` | Allows the use of the rainbow tag.
 `decorations` | Allows the use of obfuscated, bold, strikethrough, underlined, and italic. If a player has this permission, the specific decoration permissions won't be checked.
