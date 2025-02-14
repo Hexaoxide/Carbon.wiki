@@ -1,20 +1,18 @@
-Here you will find basic configuration instructions and guidelines for the Carbon `config.conf` file. The default config itself can be found [here](config.conf)
-
 ## Getting Started
 
 Before you can begin to effectively configure Carbon, it is necessary to understand the basis of the plugin, and a little bit about how it works. Carbon is built on **channels**, or, different chats which people can see and send messages in, based on a variety of different factors. 
 
-This includes [permissions](Permissions), especially the ability to send messages and the ability to receive messages in a particular channel, each of which is controlled by a separate permission. 
+This includes [permissions](../Permissions), especially the ability to send messages and the ability to receive messages in a particular channel, each of which is controlled by a separate permission. 
 
 Just about every single setting and format in Carbon is configurable, which allows for massive potential! Want a broadcast channel with a special format? Simply create it in the config, and only give your players permission to see the channel, not send messages. Make the channel unignorable, and *bam*! a broadcast channel, exactly how you wanted.
 
-With that covered, we will go over in a bit more detail the channel system, the basic options which most people will need to use, and the placeholders which Carbon supports in its formatting.
+## Formatting
 
-## Channels System
+The style for message formatting is [MiniMessage](https://docs.adventure.kyori.net/minimessage#format). The only place legacy formatting is supported in any capacity by Carbon is as the result of a PAPI placeholder. Anywhere else it works is a bug. The [Kyorify](https://api.extendedclip.com/expansions/kyorify/) PAPI expansion can be used to convert placeholders which return legacy formatting to MiniMessage.
 
-The channels system, as described above, is a powerful method of customizing chat exactly how you want it. Even if you want just one channel, it's a simple matter to configure it to function exactly how you want it to! Here's an overview:
+## Configuration
 
-## Overview
+Carbon has various global settings that can be configured as follows in the `config.conf` file. Note that individual channels can be configured too as seen [here](../Channel-Configuration).
 
 ### `config-version`
 
@@ -22,9 +20,9 @@ Used internally to track changes to the config. Do not edit manually.
 
 ### `default-locale`
 
-This setting determines the default locale used for plugin messages. By default it is `en_US` which corresponds to the [`messages-en_US.properties`](messages-en_US.properties) file in the `CarbonChat/locale` folder. For translations, there are various tags/placeholders used throughout the files such as <display_name> and <input>, note that these may or may not parse if used in other translation keys! For example <input> may not work in `whisper.from` translation key. Following are some tags you can use that are not used in the default translation file:
+This setting determines the default locale used for plugin messages. By default it is `en_US` which corresponds to the `messages-en_US.properties` file in the `CarbonChat/locale` folder. MiniMessage is used here too for formatting, see [here](#formatting) for more info. For translations, there are various tags/placeholders used throughout the files such as <display_name> and <input>, note that these may or may not parse if used in other translation keys! For example <input> may not work in `whisper.from` translation key. Following are some tags you can use that are not used in the default translation file:
 
-#### `<render_for>`
+- `<render_for>`
 
 <render_for> dynamically renders placeholders for a specific player, useful in places such as `whisper.to` format and other keys. It can be used to render placeholders with respect to the recipient for example instead of the sender's.
 
@@ -42,7 +40,7 @@ Above example ensures the whisper message sender sees the prefix of the recipien
 
 ### `default-channel`
 
-This setting determines the channel that players will be in when they join. By default it is `carbon:global`, which corresponds to the [`global.conf`](global.conf) file in the `CarbonChat/channels` folder.
+This setting determines the channel that players will be in when they join. By default it is `carbon:global`, which corresponds to the `global.conf` file in the `CarbonChat/channels` folder.
 
 ### `return-to-default-channel`
 
