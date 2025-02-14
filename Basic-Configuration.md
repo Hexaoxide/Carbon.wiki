@@ -2,7 +2,7 @@
 
 Before you can begin to effectively configure Carbon, it is necessary to understand the basis of the plugin, and a little bit about how it works. Carbon is built on **channels**, or, different chats which people can see and send messages in, based on a variety of different factors. 
 
-This includes [permissions](../Permissions), especially the ability to send messages and the ability to receive messages in a particular channel, each of which is controlled by a separate permission. 
+This includes [permissions](Permissions), especially the ability to send messages and the ability to receive messages in a particular channel, each of which is controlled by a separate permission. 
 
 Just about every single setting and format in Carbon is configurable, which allows for massive potential! Want a broadcast channel with a special format? Simply create it in the config, and only give your players permission to see the channel, not send messages. Make the channel unignorable, and *bam*! a broadcast channel, exactly how you wanted.
 
