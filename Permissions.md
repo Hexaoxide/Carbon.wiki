@@ -46,7 +46,7 @@ carbon.itemlink | Allows a player to display their held or equipped item in chat
 carbon.nickname.tags.`<type>` | Handles permissions that are checked when setting a nickname. Available types are listed [here](#format-tag-permissions).
 carbon.parties.name.tags.`<type>` | Handles permissions that are checked when setting a partyname. Available types are listed [here](#format-tag-permissions).
 carbon.messagetags.`<type>` | Handles permissions that are checked when sending a message in chat. Available types are listed [here](#format-tag-permissions).
-carbon.chatplaceholders | Converts Legacy Formatting to MiniMessage automatically
+carbon.chatplaceholders | Allows using placeholders in chat messages
 
 # Itemlinks
 Itemlinks will not work if Carbon is installed on Velocity.
