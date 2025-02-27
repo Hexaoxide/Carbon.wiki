@@ -213,7 +213,7 @@ Settings for compatibility with other plugins and mods. Settings only apply when
 
 - `discordsrv` – Enables integration with [DiscordSRV](https://modrinth.com/plugin/discordsrv/versions).
 - `essentialsx_discord` – Enables integration with [EssentialsX Discord](https://essentialsx.net/downloads.html).
-- `factionsuuid` – Enables support for [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/).
+- `factionsuuid` – Enables support for [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/). In case of issues with double messages set `tagHandledByAnotherPlugin` to true in the main config file of FUUID.
 	- `faction-channel` – Whether to enable a dedicated faction chat channel.
 	- `alliance-channel` – Whether to enable an alliance chat channel.
 	- `truce-channel` – Whether to enable a truce chat channel.
