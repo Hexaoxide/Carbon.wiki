@@ -16,6 +16,7 @@ Placeholder | Description
 %carbonchat_nickname_l% | Returns the player's nickname (or username if none is set) in legacy section sign formatting.
 %carbonchat_displayname% | Returns the player's display name (formatted nickname or username) in MiniMessage formatting.
 %carbonchat_displayname_l% | Returns the player's display name (formatted nickname or username) in legacy section sign formatting.
+%carbonchat_channel_key% | Returns the channel key of the player's currently joined channel
 
 Placeholders from PlaceholderAPI can be used in many message formats out of the box, in their usual `%placeholder%` format.
 
