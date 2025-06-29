@@ -4,7 +4,7 @@ Releases and betas are published to Maven Central
 <details>
 <summary>Using snapshot builds</summary>
 
-> Snapshot builds are available on the Sonatype snapshots maven repository: `https://s01.oss.sonatype.org/content/repositories/snapshots/`
+> Snapshot builds are available on the Sonatype snapshots maven repository: `https://central.sonatype.com/repository/maven-snapshots/`
 >
 > Consult your build tool's documentation for details on adding maven repositories to your project.
 </details>
