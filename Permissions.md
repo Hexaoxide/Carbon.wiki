@@ -82,3 +82,6 @@ Type | Function
 `font` | Allows the use of fonts.
 `reset` | Allows the use of the reset tag.
 `newline` | Allows the use of the newline tag.
+`pride` | Allows the use of the pride tag.
+`shadow_color` | Allows the use of the shadow color tag.
+`transition` | Allows the use of the transition tag.
