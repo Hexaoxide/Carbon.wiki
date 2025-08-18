@@ -24,9 +24,9 @@ For Carbon to start up, you need LuckPerms. This is in order to retrieve groups,
 
 ## Compatibility
 
-- Paper 1.19.4+
-- Fabric 1.20.1
-- Velocity 3.2.0+
+- Paper 1.21.1+
+- Fabric 1.21.1
+- Velocity 3.4.0-SNAPSHOT+
 - ~~Sponge API 11 (1.20.1)~~
 
 *Sponge module is awaiting updates.*
