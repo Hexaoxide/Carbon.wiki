@@ -6,17 +6,17 @@ Placeholders from MiniPlaceholders can be used in most message formats.
 
 ## [PlaceholderAPI](https://hangar.papermc.io/HelpChat/PlaceholderAPI) (Paper servers)
 
+Party, nickname, and displayname placeholders can be appended with `_l` and `_p` for legacy and plain formatting options.
+
 Carbon provides the following placeholders to PlaceholderAPI:
 
 Placeholder | Description
 | --- | --- |
 %carbonchat_party% | Returns the player's current party in MiniMessage formatting. Will be blank if they are not in a party.
-%carbonchat_party_l% | Returns the player's current party in legacy section sign formatting. Will be blank if they are not in a party.
 %carbonchat_nickname% | Returns the player's nickname (or username if none is set) in MiniMessage formatting.
-%carbonchat_nickname_l% | Returns the player's nickname (or username if none is set) in legacy section sign formatting.
 %carbonchat_displayname% | Returns the player's display name (formatted nickname or username) in MiniMessage formatting.
-%carbonchat_displayname_l% | Returns the player's display name (formatted nickname or username) in legacy section sign formatting.
 %carbonchat_channel_key% | Returns the channel key of the player's currently joined channel
+
 
 Placeholders from PlaceholderAPI can be used in many message formats out of the box, in their usual `%placeholder%` format.
 
