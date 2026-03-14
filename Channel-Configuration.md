@@ -3,6 +3,7 @@ Here you will find channel configuration instructions and guidelines for the Car
 ## Formatting
 
 The style for channel formatting is MiniMessage, see [formatting](Basic-configuration#Formatting) section for more info. PlaceholderAPI placeholders (surrounded by `%`) are permitted if you have PlaceholderAPI installed.
+A common thing is to add the luckperms prefix & suffix to the default format. It then becames ``<luckperms_prefix> <display_name> <luckperms_suffix>: <message>`` (MiniMessage) or ``%luckperms_prefix% %display_name% %luckperms_suffix%: <message>`` (Papi)
 
 ## Overview
 
