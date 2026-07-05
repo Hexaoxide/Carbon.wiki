@@ -25,5 +25,11 @@ Command | Aliases | Permission | Description
 `/togglemsg` | `/togglepm` | `carbon.togglemsg` | Hides/shows incoming private messages.
 `/carbondebug` | `/cdebug` | `carbon.debug` | Allows the sender to quickly check what carbon thinks the player's primary and non-primary groups are.
 `/carbon help` | None | `carbon.help` | Command description.
+`/party create [name]` | `/group create` | `carbon.parties` | Creates a new party. You can optionally specify a name.
+`/party [page] [page number]` | `/group [page] [page number]` | `carbon.parties` | Shows information about your current party. If you are not in a party, displays information on how to create one or accept an invitation.
+`/party accept [player]` | `/group accept [player]` | `carbon.parties` | Accepts a pending invitation. Optionally specify the player whose invitation you want to accept.
+`/party invite <player>` | `/group invite <player>` | `carbon.parties` | Invites a player to your current party.
+`/party leave` | `/group leave` | `carbon.parties` | Leaves your current party.
+`/party disband` | `/group disband` | `carbon.parties` | Disbands your current party.
 
 `<player>` in `/ignore`, `/unignore`, `/mute`, `/unmute`, `/muteinfo` and `/updateusername` can be replaced with UUID if the `-u` or `--uuid` flag is used. Example: `/mute --uuid f84c6a79-44e4-4d98-8ca7-7d6dd8bb3c64`.
