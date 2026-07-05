@@ -5,7 +5,7 @@ Command | Aliases | Permission | Description
 `/clearchat` | `/cc`, `/chatclear` | `carbon.clearchat.clear` | Clears the chat for all players except those with `carbon.chearchat.exempt`.
 `/join <channel>` | None | `carbon.join` | Joins available channels.
 `/leave <channel>` | None | `carbon.leave` | Leaves joined channels.
-/channel <channel> [message] | /<channel> | carbon.debug + carbon.channel.<channel> | Switches to the specified channel. If a message is supplied, sends it to that channel instead.
+`/channel <channel> [message]` | `/<channel>` | `carbon.debug` + `carbon.channel.<channel>` | Switches to the specified channel. If a message is supplied, sends it to that channel instead. |
 `/ignore <player>` | `/block` | `carbon.ignore` | Hides all chat messages and whispers from the specified player.
 `/unignore <player>` | `/unblock` | `carbon.ignore.unignore` | Removes a player from the sender's ignore list.
 `/ignorelist <page>` | `/listignores` | `carbon.ignore` | Shows list of ignored users.
