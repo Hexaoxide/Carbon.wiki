@@ -24,10 +24,9 @@ carbon.mute.info | Allows checking if others are muted or not.
 carbon.mute.notify | Notifies a player when someone else has been muted.
 carbon.mute.unmute | Allows unmuting a player, allowing them to use chat and send whispers.
 carbon.nickname | Allows a player to view their own nickname.
-carbon.nickname.others | Allows a player to check or set other players' nicknames.
-carbon.nickname.see | Allows a player to check their or other players' nicknames.
-carbon.nickname.self | Allows a player to check or set their own nickname.
-carbon.nickname.set | Allows a player to sets their or other players' nicknames.
+carbon.nickname.set | Allows a player to se their own nicknames.
+carbon.nickname.others | Allows a player to view other players' nicknames.
+carbon.nickname.others.set | Allows a player to set other players' nicknames.
 carbon.reload | Permits the reloading of Carbon's config, channel settings, and translations.
 carbon.spy | Allows access to the `/spy` command, allowing a player to view all private and channel messages they otherwise wouldn't see.
 carbon.updateusername | Allows access to the `/updateusername` command, which updates your/other players' username by fetching profile data again.
