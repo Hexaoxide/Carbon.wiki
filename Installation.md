@@ -22,6 +22,8 @@ Most of the settings in the default configuration are intended as examples, and 
 
 For Carbon to start up, you need LuckPerms. This is in order to retrieve groups, prefixes, and other essential formatting from a competent permissions plugin ([See Luckperms](https://luckperms.net)).
 
+When installing it on Velocity on wanting to support 1.19.1+ Clients you need to install [SignedVelocity](https://modrinth.com/plugin/signedvelocity) on the Proxy and all Backend Servers. 
+
 ## Compatibility
 
 - Paper 1.21.1+
